@@ -2,9 +2,7 @@
 
 Sydney, New South Wales, Australia
 
-[LinkedIn](https://www.linkedin.com/in/mahafuzfaysal2104/) · [GitHub](https://github.com/mahafuzfaysal2104/Resume) · [mdmahafuzfaysal@gmail.com](mailto:mdmahafuzfaysal@gmail.com)
-
-> This is my resume. I will keep it updated as I grow.
+[LinkedIn](https://www.linkedin.com/in/mahafuzfaysal2104/) · [GitHub](https://github.com/mahafuzfaysal2104/Resume) · [mahafuzfaysal.2104@gmail.com](mailto:mahafuzfaysal.2104@gmail.com)
 
 ## Career Objective
 
@@ -69,7 +67,7 @@ Full details: [Experiences.md](Experiences.md)
 ## Contact Details
 
 - **Location:** Sydney, New South Wales, Australia
-- **Email:** [mdmahafuzfaysal@gmail.com](mailto:mdmahafuzfaysal@gmail.com)
+- **Email:** [mahafuzfaysal.2104@gmail.com](mailto:mahafuzfaysal.2104@gmail.com)
 - **LinkedIn:** [linkedin.com/in/mahafuzfaysal2104](https://www.linkedin.com/in/mahafuzfaysal2104/)
 - **GitHub:** [github.com/mahafuzfaysal2104/Resume](https://github.com/mahafuzfaysal2104/Resume)
 
